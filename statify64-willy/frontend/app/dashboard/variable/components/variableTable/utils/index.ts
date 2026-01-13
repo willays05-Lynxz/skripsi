@@ -1,1 +1,0 @@
-export { transformVariablesToTableData } from './utils';
